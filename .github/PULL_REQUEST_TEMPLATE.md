@@ -13,11 +13,11 @@ Bootstrap the Laravel application for the Job & Application Tracker Portal.
 - `npm install` — passed.
 - `npm run build` — passed.
 - `php artisan migrate` — passed using MySQL.
-- `composer install` — pending full verification.
+- `composer install` —  passed.
 
 ## Checklist
 
 - [x] `.env` is excluded from Git.
 - [x] `vendor/` and `node_modules/` are excluded from Git.
 - [x] README includes setup instructions.
-- [ ] Full `composer install` verified.
+- [x] Full `composer install` verified.
